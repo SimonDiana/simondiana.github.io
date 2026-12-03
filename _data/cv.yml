@@ -60,15 +60,6 @@ cv:
         doi: 10.1039/D5CP03524D
         url: https://doi.org/10.1039/D5CP03524D
 
-      - title: Coarse-Grained Geometric Quantum Dynamics in the Tensor Network Representation
-        authors:
-          - Mo Sha
-          - Bing Gu
-        journal: arXiv:2601.16913
-        date: "2026-01-23"
-        doi: 10.48550/arXiv.2601.16913
-        url: https://doi.org/10.48550/arXiv.2601.16913
-
     Awards:
       - name: Outstanding Graduate of Soochow University
         date: "2024"
