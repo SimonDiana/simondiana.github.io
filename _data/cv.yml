@@ -42,6 +42,15 @@ cv:
           - Completed a school-based chemistry teaching practicum involving lesson preparation, classroom instruction, and student support.
 
     Publications:
+      - title: Ab Initio Conical Intersection Dynamics from Coarse-Grained Electronic Quantum Geometry
+        authors:
+          - Mo Sha
+          - Bing Gu
+        journal: Journal of Chemical Theory and Computation (ASAP)
+        date: "2026-11-16"
+        doi: 10.1021/acs.jctc.6c01506
+        url: https://doi.org/10.1021/acs.jctc.6c01506
+
       - title: Exponential Convergence of the Local Diabatic Representation for Nonadiabatic Eigenvalue Problems
         authors:
           - Mo Sha
