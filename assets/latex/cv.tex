@@ -1,0 +1,116 @@
+% CV of Mo Sha --- compiled with pdflatex
+% Source of content: _data/cv.yml, _bibliography/papers.bib, _pages/about.md, _data/socials.yml
+\documentclass[11pt]{article}
+
+\usepackage[a4paper,top=1.05in,bottom=1.05in,left=1in,right=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{times}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\setlength{\emergencystretch}{2em}
+\newlength{\sectitleskip}
+\setlength{\sectitleskip}{9pt}
+
+% Section heading with rule underneath
+\newcommand{\cvsection}[1]{%
+  \vspace{\sectitleskip}%
+  {\large\bfseries #1}\par
+  \vspace{-6pt}%
+  \noindent\rule{\textwidth}{0.8pt}\par
+  \vspace{3pt}%
+}
+
+% Bold left / bold right line
+\newcommand{\cvheading}[2]{\noindent\textbf{#1}\hfill\textbf{#2}\par}
+% Normal left / normal right line
+\newcommand{\cvline}[2]{\noindent#1\hfill#2\par}
+
+\newlist{cvitems}{itemize}{1}
+\setlist[cvitems]{label=$\bullet$,leftmargin=1.4em,topsep=1pt,itemsep=0pt,parsep=0pt}
+
+\begin{document}
+
+% ---------------------------------------------------------------- header
+\begin{center}
+  {\LARGE\bfseries SHA Mo}\\[5pt]
+  Email: \href{mailto:jsczfx1641501004@gmail.com}{jsczfx1641501004@gmail.com}\quad\textbar\quad
+  Website: \href{https://simondiana.github.io}{simondiana.github.io}\quad\textbar\quad
+  Hangzhou, Zhejiang, China\\[2pt]
+  GitHub: \href{https://github.com/SimonDiana}{github.com/SimonDiana}\quad\textbar\quad
+  ORCID: \href{https://orcid.org/0009-0003-1717-4517}{0009-0003-1717-4517}
+\end{center}
+
+% ---------------------------------------------------------------- education
+\cvsection{Education}
+
+\cvheading{Westlake University}{Hangzhou, Zhejiang, China}
+\cvline{Ph.D. in Chemistry}{August 2024 -- June 2029 (expected)}
+\noindent Advisor: Prof. Bing Gu\\
+\noindent Dissertation: Large-Scale Quantum Geometric Molecular Dynamics
+
+\vspace{7pt}
+
+\cvheading{Soochow University}{Suzhou, Jiangsu, China}
+\cvline{B.S. in Chemistry (Education)}{September 2020 -- June 2024}
+\noindent Advisor: Prof. Xiaoguang Bao
+
+% ---------------------------------------------------------------- research
+\cvsection{Research Interests}
+
+Development of tensor-network methods for large-scale quantum dynamics, quantum
+geometric molecular dynamics, and fully quantum simulations of conical
+intersection dynamics from first principles.
+
+% ---------------------------------------------------------------- publications
+\cvsection{Publications}
+
+\textbf{Ab Initio Conical Intersection Dynamics from Coarse-Grained Electronic Quantum
+Geometry}\\
+Mo Sha and Bing Gu. \textit{Journal of Chemical Theory and Computation}, 2026.\\
+\href{https://doi.org/10.1021/acs.jctc.6c01506}{doi:10.1021/acs.jctc.6c01506}
+
+\vspace{6pt}
+
+\textbf{Exponential Convergence of the Local Diabatic Representation for Nonadiabatic
+Eigenvalue Problems}\\
+Mo Sha and Bing Gu. \textit{Physical Chemistry Chemical Physics}, 28(15):9726--9744, 2026.\\
+\href{https://doi.org/10.1039/D5CP03524D}{doi:10.1039/D5CP03524D}
+
+% ---------------------------------------------------------------- teaching
+\cvsection{Teaching Experience}
+
+\cvheading{Westlake University}{Hangzhou, Zhejiang, China}
+\cvline{Teaching Assistant, Physical Chemistry I}{September 2025 -- January 2026}
+\begin{cvitems}
+  \item Assisted course instruction through problem-solving guidance, assessment support, and student consultation.
+\end{cvitems}
+
+\vspace{7pt}
+
+\cvheading{Suzhou Tianjiabing Experimental High School}{Suzhou, Jiangsu, China}
+\cvline{Student Teacher, Chemistry}{September 2023 -- December 2023}
+\begin{cvitems}
+  \item Completed a school-based chemistry teaching practicum involving lesson preparation, classroom instruction, and student support.
+\end{cvitems}
+
+% ---------------------------------------------------------------- awards
+\cvsection{Honors \& Awards}
+
+\noindent
+\begin{tabular}{@{}p{0.74\textwidth}@{\hfill}r@{}}
+  \hline
+  Outstanding Graduate of Soochow University & 2024 \\
+  \hline
+\end{tabular}
+
+% ---------------------------------------------------------------- skills
+\cvsection{Certifications \& Skills}
+
+\noindent Programming: Python, Java, Pascal\\
+\noindent Scientific typesetting: LaTeX
+
+\end{document}
