@@ -1,0 +1,8 @@
+# LaTeX build artifacts (the distributable PDF lives in assets/pdf/)
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.pdf
+*.synctex.gz
